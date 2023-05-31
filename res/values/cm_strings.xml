@@ -199,4 +199,10 @@
     <!-- Override Mock Location restriction -->
     <string name="override_mock_location_title">Override MockLocation restriction</string>
     <string name="override_mock_location_summary">When enabled, apps cannot detect mock locations</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Search</string>
+    <string name="search_apps">Search apps</string>
+    <string name="hide_developer_status_title">Hide developer status</string>
+    <string name="hide_developer_status_summary">Hide developer status from apps</string>
 </resources>
